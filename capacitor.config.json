@@ -1,0 +1,10 @@
+{
+  "appId": "gr.pylonodigos.manual3",
+  "appName": "ManualAppRC 3",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}
